@@ -11,25 +11,29 @@ Repository lưu trữ các bài tập, bài thực hành và dự án học ph�
 
 ## Công nghệ sử dụng
 
-- **Framework:** React Native, Expo
+- **Framework:** React Native, Expo, React Navigation
 - **Ngôn ngữ:** TypeScript
 - **Công cụ:** Node.js, npm, Git / GitHub
 
-## Cấu trúc repository
+## Danh sách bài thực hành
 
-Mỗi bài tập / dự án sẽ được tổ chức thành một thư mục riêng biệt ở thư mục gốc của repository:
+| Buổi | Chủ đề | Nhánh / Mã nguồn |
+| :---: | :--- | :---: |
+| Buổi 1 | Tổng quan lập trình di động — Hello World ("Cà phê gần tôi") | [`Buoi1&2_0024419350`](https://github.com/0024419350-a11y/IN430208_LTTBDD/tree/Buoi1%262_0024419350/CafeGanToi) |
+| Buổi 2 | Ứng dụng Native và React cơ bản — `CafeCard`, Props & State | [`Buoi1&2_0024419350`](https://github.com/0024419350-a11y/IN430208_LTTBDD/tree/Buoi1%262_0024419350/CafeGanToi) |
+| Buổi 3 | Flexbox và bố cục — Theme tokens, Card layout & Responsive grid | [`Buoi3&4_0024419350`](https://github.com/0024419350-a11y/IN430208_LTTBDD/tree/Buoi3%264_0024419350/CafeGanToi) |
+| Buổi 4 | Điều hướng giữa các màn hình — Context, Stack & Bottom Tabs | [`Buoi3&4_0024419350`](https://github.com/0024419350-a11y/IN430208_LTTBDD/tree/Buoi3%264_0024419350/CafeGanToi) |
+| Buổi 5 | Hiển thị danh sách — API giả, FlatList, tìm kiếm, lọc, sắp xếp & làm mới | [`Buoi5&6_0024419350`](https://github.com/0024419350-a11y/IN430208_LTTBDD/tree/Buoi5%266_0024419350/CafeGanToi) |
+| Buổi 6 | Hiển thị tiến độ — Tải theo trang, SkeletonCard, ProgressBar & FeaturedCarousel | [`Buoi5&6_0024419350`](https://github.com/0024419350-a11y/IN430208_LTTBDD/tree/Buoi5%266_0024419350/CafeGanToi) |
+
+## Cấu trúc repository
 
 ```text
 IN430208_LTTBDD/
 ├── README.md
-└── <ten-bai-tap>/        # Mã nguồn từng bài tập / thực hành
+├── .gitignore
+└── CafeGanToi/           # Dự án thực hành xuyên suốt học phần (theo từng nhánh buổi học)
 ```
-
-## Danh sách bài tập
-
-| STT | Thư mục | Nội dung | Trạng thái |
-| :-: | :--- | :--- | :---: |
-| — | *(Đang cập nhật)* | Các bài tập sẽ được bổ sung theo tiến độ học phần | — |
 
 ## Hướng dẫn chạy bài tập
 
@@ -37,8 +41,8 @@ IN430208_LTTBDD/
 # 1. Clone repository
 git clone https://github.com/0024419350-a11y/IN430208_LTTBDD.git
 
-# 2. Di chuyển vào thư mục bài tập cần chạy
-cd IN430208_LTTBDD/<ten-bai-tap>
+# 2. Di chuyển vào thư mục dự án
+cd IN430208_LTTBDD/CafeGanToi
 
 # 3. Cài đặt thư viện
 npm install
